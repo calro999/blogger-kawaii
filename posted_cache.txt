@@ -1343,3 +1343,4 @@ aoi-depart:10473444
 cottonfamily:10000169
 han-world:10009898
 fullout:10053121
+kirikiri:10002313
