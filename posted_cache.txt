@@ -1378,3 +1378,4 @@ wizshop:10000931
 pinkcat:10007708
 lieben:10000574
 kazinaru:10001610
+teddyshop:10016143
