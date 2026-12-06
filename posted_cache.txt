@@ -1388,3 +1388,4 @@ interior-palette:10080558
 plusnao:10355125
 cinemacollection:10118340
 karabo:10062803
+free-jin-japan:10000002
