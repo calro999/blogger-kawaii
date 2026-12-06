@@ -1382,3 +1382,4 @@ teddyshop:10016143
 f442020-beppu:10000803
 le-noble:10062991
 nusa:10003316
+utshoppingstore:10063656
