@@ -1393,3 +1393,4 @@ aoi-depart:10485956
 overfrag:10002722
 tgk-shop:10001013
 handmade-flower-parts:10006801
+hankoya-shop:10024343
