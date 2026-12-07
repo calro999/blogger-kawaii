@@ -1396,3 +1396,4 @@ handmade-flower-parts:10006801
 hankoya-shop:10024343
 soeru:10000714
 trefle:10011861
+towelshopfriend:10000715
