@@ -1481,3 +1481,4 @@ re-lshop:10011289
 zakkashop:10017137
 livingut:10218141
 le-ciel-clair:10000466
+yanaoreshop:10020679
