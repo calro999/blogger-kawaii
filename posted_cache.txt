@@ -1509,3 +1509,4 @@ backyard-1:10368501
 fuseya-note:10028800
 kokouki:10029096
 ypshop:10006780
+nanna:10000303
