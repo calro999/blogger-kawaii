@@ -1512,3 +1512,4 @@ ypshop:10006780
 nanna:10000303
 mellow-store:10004154
 laforest:10130446
+friendshill-store:10000226
