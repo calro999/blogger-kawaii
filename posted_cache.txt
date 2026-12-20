@@ -1519,3 +1519,4 @@ pyokotto:10000307
 rocco-shop:10001776
 yanaoreshop:10020731
 interior-klein:10047379
+low-ya:10008396
