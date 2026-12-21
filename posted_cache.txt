@@ -1527,3 +1527,4 @@ shop-sir:10007974
 r-e-zakkaya:10475708
 way-ugo:10992500
 crown-musen:10022900
+tokusenkan:10001905
