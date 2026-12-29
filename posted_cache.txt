@@ -1609,3 +1609,4 @@ applecollection:10056901
 festival-plaza:10025316
 geki-pla:10025138
 ale-store:10021054
+bellemarvelous:10000519
