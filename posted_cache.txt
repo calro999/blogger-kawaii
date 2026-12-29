@@ -1607,3 +1607,4 @@ han-world:10011912
 motto-motto:10076715
 applecollection:10056901
 festival-plaza:10025316
+geki-pla:10025138
